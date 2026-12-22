@@ -4,6 +4,7 @@ export const profile = {
   lastName: "Perdana",
   initials: "AP",
   role: "Full-Stack Developer",
+  tagline: "Pemilik usaha yang belajar ngoding, lalu membangun sendiri web toko dan sistem operasional perusahaannya, dari database sampai server.",
   email: "adam.perdana@outlook.com",
   location: "Jakarta Timur, Indonesia",
   github: "https://github.com/AdamPerdana",
