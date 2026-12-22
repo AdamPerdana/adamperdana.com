@@ -1,0 +1,36 @@
+name: CI
+
+# jalan tiap ada PR ke main dan tiap ada yang masuk ke main
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+# kalau push lagi ke PR yang sama, yang lama dibatalin
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Lint, cek tipe, build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Cek tipe
+        run: npx tsc --noEmit
+
+      - name: Build
+        run: npm run build
