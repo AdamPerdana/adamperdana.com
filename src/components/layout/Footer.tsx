@@ -28,8 +28,7 @@ export default function Footer() {
               © {year} {profile.firstName} {profile.lastName}
             </Typography>
             <Typography variant="caption" color="text.secondary">
-              Web ini dan semua proyek di dalamnya berjalan di server saya
-              sendiri.
+              Built & self-hosted on a Linux homelab
             </Typography>
           </Box>
 
