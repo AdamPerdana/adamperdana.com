@@ -25,6 +25,14 @@ const theme = createTheme({
   shape: {
     borderRadius: 12,
   },
+  components: {
+    MuiCssBaseline: {
+      styleOverrides: {
+        html: { scrollBehavior: "smooth" },
+        "section[id]": { scrollMarginTop: 72 },
+      },
+    },
+  },
 });
 
 export default theme;
