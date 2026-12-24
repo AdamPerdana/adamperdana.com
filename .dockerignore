@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.git
+.github
+*.tsbuildinfo
+.env*
+AGENTS.md
+docs
