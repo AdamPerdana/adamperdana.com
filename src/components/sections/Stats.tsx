@@ -3,17 +3,17 @@ import Container from "@mui/material/Container";
 import Paper from "@mui/material/Paper";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
-import WorkOutlinedIcon from "@mui/icons-material/WorkOutlined";
 import WebAssetIcon from "@mui/icons-material/WebAsset";
 import TaskAltIcon from "@mui/icons-material/TaskAlt";
-import LayersOutlinedIcon from "@mui/icons-material/LayersOutlined";
+import WorkspacePremiumOutlinedIcon from "@mui/icons-material/WorkspacePremiumOutlined";
+import DnsOutlinedIcon from "@mui/icons-material/DnsOutlined";
 import { stats } from "@/data/stats";
 
 const icons = {
-  bisnis: WorkOutlinedIcon,
   aplikasi: WebAssetIcon,
   test: TaskAltIcon,
-  teknologi: LayersOutlinedIcon,
+  sertifikat: WorkspacePremiumOutlinedIcon,
+  server: DnsOutlinedIcon,
 };
 
 export default function Stats() {
