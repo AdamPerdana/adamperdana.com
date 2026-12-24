@@ -1,4 +1,4 @@
-// sertifikat yang ditampilkan, link mengarah ke halaman verifikasi resmi
+// sertifikat yang ditampilkan
 export const certificates = [
   {
     title: "Menjadi Node.js Application Developer",
@@ -17,5 +17,11 @@ export const certificates = [
     issuer: "Dicoding",
     date: "Nov 2026",
     url: "https://www.dicoding.com/certificates/1OP87R1O8ZQK",
+  },
+  {
+    title: "Bootcamp Fullstack Developer",
+    issuer: "HariSenin",
+    date: "2026",
+    url: "",
   },
 ];
