@@ -8,7 +8,7 @@ export default function Projects() {
   return (
     <Container id="proyek" component="section" sx={{ pb: { xs: 6, md: 10 } }}>
       <Typography variant="h4" component="h2" sx={{ fontWeight: 700, mb: 3 }}>
-        Proyek unggulan
+        Project
       </Typography>
       <Box
         sx={{

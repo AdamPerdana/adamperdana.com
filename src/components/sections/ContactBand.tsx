@@ -33,10 +33,10 @@ export default function ContactBand() {
         >
           <Box sx={{ flex: 2 }}>
             <Typography variant="h5" component="h2" sx={{ fontWeight: 700 }}>
-              Mari kerja sama
+              Open to opportunities
             </Typography>
             <Typography variant="body2" color="text.secondary">
-              Terbuka untuk posisi full-stack atau backend developer.
+              Full-Stack & Backend Developer roles
             </Typography>
           </Box>
           <InfoItem label="Email" value={profile.email} />

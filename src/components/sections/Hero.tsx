@@ -101,7 +101,7 @@ export default function Hero() {
               size="large"
               sx={{ borderColor: "divider" }}
             >
-              Lihat proyek
+              Lihat Project
             </Button>
           </Stack>
 
@@ -170,17 +170,6 @@ export default function Hero() {
               style={{ objectFit: "cover" }}
             />
           </Box>
-
-          <FloatingStat
-            value="5+"
-            label="Tahun di bisnis"
-            sx={{ left: 0, top: { xs: 110, md: 150 } }}
-          />
-          <FloatingStat
-            value="2"
-            label="Aplikasi live"
-            sx={{ right: 0, top: { xs: 230, md: 300 } }}
-          />
         </Box>
       </Stack>
     </Container>

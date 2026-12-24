@@ -1,6 +1,6 @@
 export const stats = [
-  { icon: "bisnis", value: "5+", label: "Tahun menjalankan bisnis" },
-  { icon: "aplikasi", value: "2", label: "Aplikasi dipakai bisnis" },
-  { icon: "test", value: "280+", label: "Test otomatis" },
-  { icon: "teknologi", value: "10+", label: "Teknologi utama" },
+  { icon: "bisnis", value: "2", label: "Live Apps" },
+  { icon: "aplikasi", value: "280+", label: "Automated Tests" },
+  { icon: "test", value: "4", label: "Certifications" },
+  { icon: "teknologi", value: "1", label: "Self-Hosted Server" },
 ] as const;
