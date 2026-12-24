@@ -6,41 +6,8 @@ import Typography from "@mui/material/Typography";
 import Button from "@mui/material/Button";
 import Chip from "@mui/material/Chip";
 import Link from "@mui/material/Link";
-import Paper from "@mui/material/Paper";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import { profile } from "@/data/profile";
-
-// kartu angka kecil yang nempel di samping foto
-function FloatingStat({
-  value,
-  label,
-  sx,
-}: {
-  value: string;
-  label: string;
-  sx: object;
-}) {
-  return (
-    <Paper
-      variant="outlined"
-      sx={{ position: "absolute", px: 2, py: 1.5, ...sx }}
-    >
-      <Typography
-        sx={{
-          fontSize: 26,
-          fontWeight: 700,
-          lineHeight: 1.1,
-          color: "primary.main",
-        }}
-      >
-        {value}
-      </Typography>
-      <Typography variant="body2" color="text.secondary">
-        {label}
-      </Typography>
-    </Paper>
-  );
-}
 
 export default function Hero() {
   return (
@@ -129,7 +96,7 @@ export default function Hero() {
           </Stack>
         </Stack>
 
-        {/* kanan: foto + 2 kartu angka */}
+        {/* kanan: foto */}
         <Box
           sx={{
             position: "relative",
@@ -138,7 +105,6 @@ export default function Hero() {
             flexShrink: 0,
           }}
         >
-          {/* lingkaran latar di belakang foto */}
           <Box
             sx={{
               position: "absolute",
