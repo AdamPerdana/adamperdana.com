@@ -16,9 +16,9 @@ export default function About() {
           </Typography>
           <Typography color="text.secondary">
             Berangkat dari masalah operasional nyata, saya belajar coding dan
-            membangun storefront serta modul ERP/POS dari nol—mulai dari
-            database modeling, REST API, sampai deploy menggunakan Docker di
-            server sendiri.
+            membangun storefront serta modul ERP/POS mulai dari database
+            modeling, REST API, sampai deploy menggunakan Docker di server
+            sendiri.
           </Typography>
           <Typography color="text.secondary">
             Sekarang siap bergabung ke tim engineering untuk berkontribusi

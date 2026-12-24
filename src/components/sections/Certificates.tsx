@@ -17,12 +17,16 @@ export default function Certificates() {
       <Box
         sx={{
           display: "grid",
-          gridTemplateColumns: { xs: "1fr", md: "repeat(3, 1fr)" },
+          gridTemplateColumns: {
+            xs: "1fr",
+            sm: "repeat(2, 1fr)",
+            lg: "repeat(4, 1fr)",
+          },
           gap: 2,
         }}
       >
         {certificates.map((certificate) => (
-          <CertificateCard key={certificate.url} certificate={certificate} />
+          <CertificateCard key={certificate.title} certificate={certificate} />
         ))}
       </Box>
     </Container>

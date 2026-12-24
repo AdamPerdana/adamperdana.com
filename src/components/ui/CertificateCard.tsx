@@ -28,13 +28,18 @@ export default function CertificateCard({
         </Typography>
       </CardContent>
       <CardActions sx={{ px: 2, pb: 2 }}>
-        <Button
-          href={certificate.url}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Lihat sertifikat ↗
-        </Button>
+        {/* kalau link belum ada, tombolnya dimatiin dulu */}
+        {certificate.url ? (
+          <Button
+            href={certificate.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Lihat sertifikat ↗
+          </Button>
+        ) : (
+          <Button disabled>Sertifikat segera terbit</Button>
+        )}
       </CardActions>
     </Card>
   );
