@@ -15,15 +15,15 @@ export default function About() {
             Tentang saya
           </Typography>
           <Typography color="text.secondary">
-            Saya tidak berangkat dari jurusan IT. Saya memulai dari bisnis: lima
-            tahun menjalankan distribusi sterno, mengurus penjualan, stok,
-            sampai pembukuan. Dari situ saya mulai belajar ngoding sendiri lewat
-            Dicoding, dan yang awalnya coba-coba ternyata jadi hal yang paling
-            saya nikmati.
+            Berangkat dari masalah operasional nyata, saya belajar coding dan
+            membangun storefront serta modul ERP/POS dari nol—mulai dari
+            database modeling, REST API, sampai deploy menggunakan Docker di
+            server sendiri.
           </Typography>
           <Typography color="text.secondary">
-            Sekarang saya ingin membawa cara berpikir itu ke tim developer:
-            membangun aplikasi yang benar-benar dipakai.
+            Sekarang siap bergabung ke tim engineering untuk berkontribusi
+            membangun sistem, sekaligus belajar dari kolaborasi tim yang lebih
+            besar.
           </Typography>
         </Stack>
 

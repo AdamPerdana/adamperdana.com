@@ -12,7 +12,7 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
-  title: "Adam Perdana | Full-Stack Developer",
+  title: "Adam Perdana | Full-Stack / Backend Developer",
   description:
     "Portofolio Adam Perdana, full-stack developer yang membangun web toko dan sistem operasional perusahaannya sendiri.",
   other: { "darkreader-lock": "" },

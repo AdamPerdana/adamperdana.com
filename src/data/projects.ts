@@ -6,7 +6,7 @@ export const projects = [
     image: "/screenshots/store.webp",
     stack: ["Next.js", "TypeScript", "MUI", "Prisma", "MySQL", "Docker"],
     description:
-      "Web toko sterno untuk hotel, restoran, dan katering. Pesanan masuk ke WhatsApp admin dan tercatat di dashboard.",
+      "Storefront katalog B2B dan checkout pengumpul leads, lengkap dengan admin panel untuk kelola produk, pantau trafik pengunjung, dan tracking follow-up.",
     links: [
       { label: "Lihat website", href: "https://solutioncorp.id" },
       {
@@ -21,7 +21,7 @@ export const projects = [
     image: "/screenshots/admin.webp",
     stack: ["NestJS", "React", "MUI", "Prisma", "MySQL", "Docker"],
     description:
-      "Dashboard operasional: POS, stok, piutang, hutang, sampai laba rugi. Akun demo: demo / demo123.",
+      "Dashboard operasional internal: POS, mutasi stok, piutang/hutang, sampai laporan laba rugi. Feel free coba akun demo: demo / demo123.",
     links: [
       { label: "Coba demo", href: "https://demo.solutioncorp.id" },
       {
