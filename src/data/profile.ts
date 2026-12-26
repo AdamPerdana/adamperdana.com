@@ -9,7 +9,7 @@ export const profile = {
   email: "adam.perdana@outlook.com",
   location: "Jakarta Timur, Indonesia",
   github: "https://github.com/AdamPerdana",
-  linkedin: "https://www.linkedin.com/in/USERNAME_LINKEDIN",
+  linkedin: "https://www.linkedin.com/in/adamperdana/",
   cv: "/cv-adam-perdana.pdf",
 };
 
